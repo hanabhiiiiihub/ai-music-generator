@@ -1,0 +1,19 @@
+# --- big / rebuildable files: keep them out of git ---
+# tokens.mat (rebuilt by step1_preprocess)
+data/
+# trained models (rebuilt by step2_train)
+checkpoints/
+checkpoints_quicktest/
+# outputs (copy your favourite pieces into samples/ instead)
+generated/
+generated_quicktest/
+*.mat
+*.wav
+
+# --- MATLAB / OS junk ---
+*.asv
+*.m~
+slprj/
+Thumbs.db
+desktop.ini
+.DS_Store
