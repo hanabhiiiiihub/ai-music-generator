@@ -9,6 +9,8 @@ generated/
 generated_quicktest/
 *.mat
 *.wav
+# ...except the example pieces in samples/
+!samples/*.wav
 
 # --- MATLAB / OS junk ---
 *.asv
